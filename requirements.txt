@@ -1,0 +1,10 @@
+# YOLOv11m notebook (tested on Google Colab, Python 3.12, A100)
+ultralytics>=8.3
+torch
+pycocotools
+pandas
+matplotlib
+seaborn
+thop
+pyyaml
+numpy

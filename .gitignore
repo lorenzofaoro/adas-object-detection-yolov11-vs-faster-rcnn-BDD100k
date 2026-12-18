@@ -1,0 +1,24 @@
+# BDD100K is not redistributed: keep images and labels out of the repo
+datasets/
+dataset/
+*.jpg
+!results/figures/*.jpg
+
+# Ultralytics outputs and weights
+runs/
+*.pt
+*.pth
+*.onnx
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
